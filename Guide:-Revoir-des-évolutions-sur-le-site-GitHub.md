@@ -21,3 +21,5 @@ Et voila une belle visualisation des évolutions. De suite, on peut poursuivre n
 Là on voit tout les modifications qui ont été faites spécifiquement à cet article depuis sa création. On peut aussi voir toutes ces choses dans des logiciels hors ligne, par exemple ici une image du logiciel GitKraken:
 
 ![Histoire d'un article en GitKraken](https://raw.githubusercontent.com/lexlib/documentation/master/img/guide%20github/History-Article-GitKraken.png)
+
+On peut aussi faire la même chose pour le fichier _Code de procédure pénale - Intégral.md_ si on veut pouvoir voir tout ce qui a changé pour une date spécifique.
