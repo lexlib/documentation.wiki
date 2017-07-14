@@ -14,4 +14,4 @@ Les dépôts sont générés à partir de la base de données de legifrance. Cet
 - Télécharger facilement l'ensemble des versions d'un code pour consultation hors ligne
 
 ## Guides
-- Revoir des évolutions sur le site GitHub
+- [Revoir des évolutions sur le site GitHub](https://github.com/lexlib/documentation/wiki/Guide:-Revoir-des-%C3%A9volutions-sur-le-site-GitHub)
