@@ -11,3 +11,7 @@ Les dépôts sont générés à partir de la base de données de legifrance. Cet
 - Consulter la version d'un code qui était en vigueur à une date spécifique
 - Voir tous les modifications qui ont été faites à un article spécifique
 - Comparer les versions consolidées d'un code ou d'un article de deux dates spécifiques
+- Télécharger facilement l'ensemble des versions d'un code pour consultation hors ligne
+
+## Guides
+- Revoir des évolutions sur le site GitHub
