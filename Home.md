@@ -20,7 +20,7 @@ Les dépôts sont générés à partir de la base de données de legifrance. Cet
 ## Référence
 - Un dépôt par code
 - Un commit par version consolidée
-- La date du commit est la date de la rentrée en vigueur de cette version. Comme git ne supporte pas des dates antérieur à 1970-01-01, les versions antérieurs sont daté premier janvier 1970, une version par seconde. Des fois un code change plusieurs fois par jour, dans quel cas des secondes sont utilisés pareil pour différencier les différentes versions.
+- La date du commit est la date de la rentrée en vigueur de cette version. Comme git ne permet pas des dates antérieur à 1970-01-01, les versions antérieurs sont datées le premier janvier 1970, une version par seconde. Des fois un code change plusieurs fois par jour, dans quel cas des secondes sont utilisés pareil pour différencier les différentes versions.
 - L'auteur du commit est le texte de loi qui introduit les modifications. S'il y a plusieurs textes qui introduisent des modifications à la même date, l'auteur sera "Plusieurs textes".
 
 ## Retours
