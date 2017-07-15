@@ -6,7 +6,7 @@ Ouvrez un terminal dans le dossier ou vous voudriez avoir le code et lancez la c
 
 `git clone https://github.com/lexlib/code-de-procedure-penale.git`
 
-La liste des urls pour tous les codes ce trouve en bas de ce guide. Un dossier `code-de-procedure-penale` devrait apparaître avec la dedans le code.
+La liste des urls pour tous les codes ce trouve en bas de ce guide (mais vous trouvez les dépôts aussi sur [l'onglet repositories du compte lexlib](https://github.com/lexlib?tab=repositories). Un dossier `code-de-procedure-penale` devrait apparaître avec la dedans le code.
 
 `cd code-de-procedure-penale`
 `git log --oneline`
@@ -64,7 +64,7 @@ cp -r code-de-procedure-penale code-de-procedure-penale-nouveau
 cd code-de-procedure-penale-nouveau
 git checkout cde7fc2
 ```
-Maintenant on a deux dossiers. Le premier contient la version du code du premier janvier 2017 et le nouveau contient la version du premier janvier 2017. Qu'a-t-il changé dans ces six mois? On peut utiliser un logiciel spécialisé pour afficher les différences entre les deux dossiers. Ici le logiciel meld, mais il y en a d'autres:
+Maintenant on a deux dossiers. Le premier contient la version du code du premier janvier 2017 et le nouveau contient la version du premier juillet 2017. Qu'a-t-il changé dans ces six mois? On peut utiliser un logiciel spécialisé pour afficher les différences entre les deux dossiers. Ici le logiciel meld, mais il y en a d'autres:
 
 `meld code-de-procedure-penale code-de-procedure-penale-nouveau`
 
@@ -76,76 +76,76 @@ Tout en bas on peut voir la version intégrale et on peut faire double clique po
 
 insert image
 
-https://github.com/lexlib/code-civil.git
-https://github.com/lexlib/code-de-commerce.git
-https://github.com/lexlib/code-de-deontologie-des-architectes.git
-https://github.com/lexlib/code-de-justice-administrative.git
-https://github.com/lexlib/code-de-justice-militaire-nouveau.git
-https://github.com/lexlib/code-de-l-action-sociale-et-des-familles.git
-https://github.com/lexlib/code-de-l-artisanat.git
-https://github.com/lexlib/code-de-l-aviation-civile.git
-https://github.com/lexlib/code-de-l-entree-et-du-sejour-des-etrangers-et-du-droit-d-asile.git
-https://github.com/lexlib/code-de-l-environnement.git
-https://github.com/lexlib/code-de-l-expropriation-pour-cause-d-utilite-publique.git
-https://github.com/lexlib/code-de-l-organisation-judiciaire.git
-https://github.com/lexlib/code-de-l-urbanisme.git
-https://github.com/lexlib/code-de-l-education.git
-https://github.com/lexlib/code-de-l-energie.git
-https://github.com/lexlib/code-de-la-consommation.git
-https://github.com/lexlib/code-de-la-construction-et-de-l-habitation.git
-https://github.com/lexlib/code-de-la-defense.git
-https://github.com/lexlib/code-de-la-famille-et-de-l-aide-sociale.git
-https://github.com/lexlib/code-de-la-legion-d-honneur-et-de-la-medaille-militaire.git
-https://github.com/lexlib/code-de-la-mutualite.git
-https://github.com/lexlib/code-de-la-propriete-intellectuelle.git
-https://github.com/lexlib/code-de-la-recherche.git
-https://github.com/lexlib/code-de-la-route.git
-https://github.com/lexlib/code-de-la-sante-publique.git
-https://github.com/lexlib/code-de-la-securite-interieure.git
-https://github.com/lexlib/code-de-la-securite-sociale.git
-https://github.com/lexlib/code-de-la-voirie-routiere.git
-https://github.com/lexlib/code-de-procedure-civile.git
-https://github.com/lexlib/code-de-procedure-penale.git
-https://github.com/lexlib/code-des-assurances.git
-https://github.com/lexlib/code-des-communes.git
-https://github.com/lexlib/code-des-communes-de-la-nouvelle-caledonie.git
-https://github.com/lexlib/code-des-douanes.git
-https://github.com/lexlib/code-des-douanes-de-mayotte.git
-https://github.com/lexlib/code-des-instruments-monetaires-et-des-medailles.git
-https://github.com/lexlib/code-des-juridictions-financieres.git
-https://github.com/lexlib/code-des-pensions-civiles-et-militaires-de-retraite.git
-https://github.com/lexlib/code-des-pensions-de-retraite-des-marins-francais-du-commerce-de-peche-ou-de-plaisance.git
-https://github.com/lexlib/code-des-pensions-militaires-d-invalidite-et-des-victimes-de-guerre.git
-https://github.com/lexlib/code-des-ports-maritimes.git
-https://github.com/lexlib/code-des-postes-et-des-communications-electroniques.git
-https://github.com/lexlib/code-des-procedures-civiles-d-execution.git
-https://github.com/lexlib/code-des-relations-entre-le-public-et-l-administration.git
-https://github.com/lexlib/code-des-transports.git
-https://github.com/lexlib/code-disciplinaire-et-penal-de-la-marine-marchande.git
-https://github.com/lexlib/code-du-cinema-et-de-l-image-animee.git
-https://github.com/lexlib/code-du-domaine-de-l-etat.git
-https://github.com/lexlib/code-du-domaine-de-l-etat-et-des-collectivites-publiques-applicable-a-la-collectivite-territoriale-d.git
-https://github.com/lexlib/code-du-domaine-public-fluvial-et-de-la-navigation-interieure.git
-https://github.com/lexlib/code-du-patrimoine.git
-https://github.com/lexlib/code-du-service-national.git
-https://github.com/lexlib/code-du-sport.git
-https://github.com/lexlib/code-du-tourisme.git
-https://github.com/lexlib/code-du-travail.git
-https://github.com/lexlib/code-du-travail-applicable-a-mayotte.git
-https://github.com/lexlib/code-du-travail-maritime.git
-https://github.com/lexlib/code-forestier-nouveau.git
-https://github.com/lexlib/code-general-de-la-propriete-des-personnes-publiques.git
-https://github.com/lexlib/code-general-des-collectivites-territoriales.git
-https://github.com/lexlib/code-general-des-impots.git
-https://github.com/lexlib/code-general-des-impots-annexe-1.git
-https://github.com/lexlib/code-general-des-impots-annexe-2.git
-https://github.com/lexlib/code-general-des-impots-annexe-3.git
-https://github.com/lexlib/code-general-des-impots-annexe-4.git
-https://github.com/lexlib/code-minier.git
-https://github.com/lexlib/code-minier-nouveau.git
-https://github.com/lexlib/code-monetaire-et-financier.git
-https://github.com/lexlib/code-penal.git
-https://github.com/lexlib/code-rural-ancien.git
-https://github.com/lexlib/code-rural-et-de-la-peche-maritime.git
-https://github.com/lexlib/code-electoral.git
-https://github.com/lexlib/livre-des-procedures-fiscales.git
+https://github.com/lexlib/code-civil.git  
+https://github.com/lexlib/code-de-commerce.git  
+https://github.com/lexlib/code-de-deontologie-des-architectes.git  
+https://github.com/lexlib/code-de-justice-administrative.git  
+https://github.com/lexlib/code-de-justice-militaire-nouveau.git  
+https://github.com/lexlib/code-de-l-action-sociale-et-des-familles.git  
+https://github.com/lexlib/code-de-l-artisanat.git  
+https://github.com/lexlib/code-de-l-aviation-civile.git  
+https://github.com/lexlib/code-de-l-entree-et-du-sejour-des-etrangers-et-du-droit-d-asile.git  
+https://github.com/lexlib/code-de-l-environnement.git  
+https://github.com/lexlib/code-de-l-expropriation-pour-cause-d-utilite-publique.git  
+https://github.com/lexlib/code-de-l-organisation-judiciaire.git  
+https://github.com/lexlib/code-de-l-urbanisme.git  
+https://github.com/lexlib/code-de-l-education.git  
+https://github.com/lexlib/code-de-l-energie.git  
+https://github.com/lexlib/code-de-la-consommation.git  
+https://github.com/lexlib/code-de-la-construction-et-de-l-habitation.git  
+https://github.com/lexlib/code-de-la-defense.git  
+https://github.com/lexlib/code-de-la-famille-et-de-l-aide-sociale.git  
+https://github.com/lexlib/code-de-la-legion-d-honneur-et-de-la-medaille-militaire.git  
+https://github.com/lexlib/code-de-la-mutualite.git  
+https://github.com/lexlib/code-de-la-propriete-intellectuelle.git  
+https://github.com/lexlib/code-de-la-recherche.git  
+https://github.com/lexlib/code-de-la-route.git  
+https://github.com/lexlib/code-de-la-sante-publique.git  
+https://github.com/lexlib/code-de-la-securite-interieure.git  
+https://github.com/lexlib/code-de-la-securite-sociale.git  
+https://github.com/lexlib/code-de-la-voirie-routiere.git  
+https://github.com/lexlib/code-de-procedure-civile.git  
+https://github.com/lexlib/code-de-procedure-penale.git  
+https://github.com/lexlib/code-des-assurances.git  
+https://github.com/lexlib/code-des-communes.git  
+https://github.com/lexlib/code-des-communes-de-la-nouvelle-caledonie.git  
+https://github.com/lexlib/code-des-douanes.git  
+https://github.com/lexlib/code-des-douanes-de-mayotte.git  
+https://github.com/lexlib/code-des-instruments-monetaires-et-des-medailles.git  
+https://github.com/lexlib/code-des-juridictions-financieres.git  
+https://github.com/lexlib/code-des-pensions-civiles-et-militaires-de-retraite.git  
+https://github.com/lexlib/code-des-pensions-de-retraite-des-marins-francais-du-commerce-de-peche-ou-de-plaisance.git  
+https://github.com/lexlib/code-des-pensions-militaires-d-invalidite-et-des-victimes-de-guerre.git  
+https://github.com/lexlib/code-des-ports-maritimes.git  
+https://github.com/lexlib/code-des-postes-et-des-communications-electroniques.git  
+https://github.com/lexlib/code-des-procedures-civiles-d-execution.git  
+https://github.com/lexlib/code-des-relations-entre-le-public-et-l-administration.git  
+https://github.com/lexlib/code-des-transports.git  
+https://github.com/lexlib/code-disciplinaire-et-penal-de-la-marine-marchande.git  
+https://github.com/lexlib/code-du-cinema-et-de-l-image-animee.git  
+https://github.com/lexlib/code-du-domaine-de-l-etat.git  
+https://github.com/lexlib/code-du-domaine-de-l-etat-et-des-collectivites-publiques-applicable-a-la-collectivite-territoriale-d.git  
+https://github.com/lexlib/code-du-domaine-public-fluvial-et-de-la-navigation-interieure.git  
+https://github.com/lexlib/code-du-patrimoine.git  
+https://github.com/lexlib/code-du-service-national.git  
+https://github.com/lexlib/code-du-sport.git  
+https://github.com/lexlib/code-du-tourisme.git  
+https://github.com/lexlib/code-du-travail.git  
+https://github.com/lexlib/code-du-travail-applicable-a-mayotte.git  
+https://github.com/lexlib/code-du-travail-maritime.git  
+https://github.com/lexlib/code-forestier-nouveau.git  
+https://github.com/lexlib/code-general-de-la-propriete-des-personnes-publiques.git  
+https://github.com/lexlib/code-general-des-collectivites-territoriales.git  
+https://github.com/lexlib/code-general-des-impots.git  
+https://github.com/lexlib/code-general-des-impots-annexe-1.git  
+https://github.com/lexlib/code-general-des-impots-annexe-2.git  
+https://github.com/lexlib/code-general-des-impots-annexe-3.git  
+https://github.com/lexlib/code-general-des-impots-annexe-4.git  
+https://github.com/lexlib/code-minier.git  
+https://github.com/lexlib/code-minier-nouveau.git  
+https://github.com/lexlib/code-monetaire-et-financier.git  
+https://github.com/lexlib/code-penal.git  
+https://github.com/lexlib/code-rural-ancien.git  
+https://github.com/lexlib/code-rural-et-de-la-peche-maritime.git  
+https://github.com/lexlib/code-electoral.git  
+https://github.com/lexlib/livre-des-procedures-fiscales.git  
