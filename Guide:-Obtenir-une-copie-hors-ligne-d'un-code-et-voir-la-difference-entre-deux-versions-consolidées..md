@@ -64,17 +64,17 @@ cp -r code-de-procedure-penale code-de-procedure-penale-nouveau
 cd code-de-procedure-penale-nouveau
 git checkout cde7fc2
 ```
-Maintenant on a deux dossiers. Le premier contient la version du code du premier janvier 2017 et le nouveau contient la version du premier juillet 2017. Qu'a-t-il changé dans ces six mois? On peut utiliser un logiciel spécialisé pour afficher les différences entre les deux dossiers. Ici le logiciel meld, mais il y en a d'autres:
+Maintenant on a deux dossiers. Le premier contient la version du code du premier janvier 2017 et le nouveau contient la version du premier juillet 2017. Qu'a-t-il changé dans ces six mois? On peut utiliser un logiciel spécialisé pour afficher les différences entre les deux dossiers. Ici le logiciel [meld](http://meldmerge.org), mais il y en a d'autres:
 
 `meld code-de-procedure-penale code-de-procedure-penale-nouveau`
 
 Ceci donne:
 
-insert image
+![Diff en meld d'un dossier](https://github.com/lexlib/documentation/blob/master/img/guide%20hors%20ligne/meld1.png)
 
 Tout en bas on peut voir la version intégrale et on peut faire double clique pour l'ouvrir. La on a la version intégrale du code avec toutes les différences visualisées:
 
-insert image
+![Diff en meld d'un fichier](https://github.com/lexlib/documentation/blob/master/img/guide%20hors%20ligne/meld2.png)
 
 https://github.com/lexlib/code-civil.git  
 https://github.com/lexlib/code-de-commerce.git  
