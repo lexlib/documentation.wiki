@@ -76,6 +76,8 @@ Tout en bas on peut voir la version intégrale et on peut faire double clique po
 
 ![Diff en meld d'un fichier](https://github.com/lexlib/documentation/blob/master/img/guide%20hors%20ligne/meld2.png)
 
+## La liste des urls pour télécharger les codes avec `git clone`
+
 https://github.com/lexlib/code-civil.git  
 https://github.com/lexlib/code-de-commerce.git  
 https://github.com/lexlib/code-de-deontologie-des-architectes.git  
