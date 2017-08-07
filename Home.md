@@ -16,6 +16,7 @@ Les dépôts sont générés à partir de la base de données de legifrance. Cet
 ## Guides
 - [Revoir des évolutions sur le site GitHub](https://github.com/lexlib/documentation/wiki/Guide:-Revoir-des-%C3%A9volutions-sur-le-site-GitHub)
 - [Obtenir une copie hors ligne d'un code et voir la difference entre deux versions consolidées](https://github.com/lexlib/documentation/wiki/Guide:-Obtenir-une-copie-hors-ligne-d'un-code-et-voir-la-difference-entre-deux-versions-consolid%C3%A9es.)
+- [Configurer l'extension firefox 'Markdown Viewer' pour une meilleure mise en page](https://github.com/lexlib/documentation/wiki/Guide:-configurer-mdviewer)
 - Externe: [Git - petit guide](http://rogerdudler.github.io/git-guide/index.fr.html)
 
 ## Référence
