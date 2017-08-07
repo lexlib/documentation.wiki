@@ -25,6 +25,7 @@ Les dépôts sont générés à partir de la base de données de legifrance. Cet
 - La date du commit est la date de la rentrée en vigueur de cette version. Comme git ne permet pas des dates antérieur à 1970-01-01, les versions antérieurs sont datées le premier janvier 1970, une version par seconde. Des fois un code change plusieurs fois par jour, dans quel cas des secondes sont utilisés pareil pour différencier les différentes versions.
 - L'auteur du commit est le texte de loi qui introduit les modifications. S'il y a plusieurs textes qui introduisent des modifications à la même date, l'auteur sera "Plusieurs textes".
 - La date de la dernière mise à jour est intégré dans le dépot sous forme d'un tag sur le dernier commit. Pour voir la dernièrre maj, lancer la commande suivante dans un terminal dans le dossier du code: `git tag`. Sur github, sur la page principal d'un dépôt, clickez sur `branch:master` à gauche pour afficher les tags.
+- Le [changelog](https://github.com/lexlib/documentation/wiki/CHANGELOG)
 
 ## Retours
 Il est possible de poser des questions ou faire des retours sur le projet par [la page _Issues_](https://github.com/lexlib/documentation/issues) sur ce dépôt (documentation) out en privé en envoyant un courriel au _lexlib sur riseup point net_.
