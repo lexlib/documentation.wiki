@@ -117,7 +117,7 @@ https://github.com/lexlib/code-des-instruments-monetaires-et-des-medailles.git
 https://github.com/lexlib/code-des-juridictions-financieres.git  
 https://github.com/lexlib/code-des-pensions-civiles-et-militaires-de-retraite.git  
 https://github.com/lexlib/code-des-pensions-de-retraite-des-marins-francais-du-commerce-de-peche-ou-de-plaisance.git  
-https://github.com/lexlib/code-des-pensions-militaires-d-invalidite-et-des-victimes-de-guerre.git  
+https://github.com/lexlib/code-des-pensions-militaires-d-invalidite-et-des-victimes-de-la-guerre.git  
 https://github.com/lexlib/code-des-ports-maritimes.git  
 https://github.com/lexlib/code-des-postes-et-des-communications-electroniques.git  
 https://github.com/lexlib/code-des-procedures-civiles-d-execution.git  
