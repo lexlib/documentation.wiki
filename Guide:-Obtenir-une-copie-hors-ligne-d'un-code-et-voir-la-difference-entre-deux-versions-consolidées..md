@@ -148,6 +148,6 @@ https://github.com/lexlib/code-minier-nouveau.git
 https://github.com/lexlib/code-monetaire-et-financier.git  
 https://github.com/lexlib/code-penal.git  
 https://github.com/lexlib/code-rural-ancien.git  
-https://github.com/lexlib/code-rural-et-de-la-peche-maritime.git  
+https://github.com/lexlib/code-rural-nouveau.git  
 https://github.com/lexlib/code-electoral.git  
 https://github.com/lexlib/livre-des-procedures-fiscales.git  
