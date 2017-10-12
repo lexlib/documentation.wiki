@@ -6,7 +6,7 @@ L'exemple ici fera un arrière plan noir avec du texte légér, mais il est faci
 
 @namespace url(http://www.w3.org/1999/xhtml);
 
-@-moz-document regexp("file:///.+\\.md") {
+@-moz-document regexp("file:///.+\\.md(#.*)?") {
 
   body
   {
@@ -49,6 +49,7 @@ L'exemple ici fera un arrière plan noir avec du texte légér, mais il est faci
   
   ul
   {
-    padding: .5rem 0 .5rem 1rem;
+    padding: .5rem 0 .5rem 2rem;
   }
+}
 ```
