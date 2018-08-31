@@ -28,4 +28,4 @@ Les dépôts sont générés à partir de la base de données de legifrance. Cet
 - Le [changelog](https://github.com/lexlib/documentation/wiki/CHANGELOG)
 
 ## Retours
-Il est possible de poser des questions ou faire des retours sur le projet par [la page _Issues_](https://github.com/lexlib/documentation/issues) sur ce dépôt (documentation) out en privé en envoyant un courriel au _lexlib sur riseup point net_.
+Il est possible de poser des questions ou faire des retours sur le projet par [la page _Issues_](https://github.com/lexlib/documentation/issues) sur ce dépôt (documentation) ou en privé en envoyant un courriel au _lexlib sur riseup point net_.
