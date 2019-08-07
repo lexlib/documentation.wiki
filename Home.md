@@ -29,3 +29,7 @@ Les dépôts sont générés à partir de la base de données de legifrance. Cet
 
 ## Retours
 Il est possible de poser des questions ou faire des retours sur le projet par [la page _Issues_](https://github.com/lexlib/documentation/issues) sur ce dépôt (documentation) ou en privé en envoyant un courriel au _lexlib sur riseup point net_.
+
+## License
+- paternité des données [DILA](https://www.data.gouv.fr/en/datasets/legi-codes-lois-et-reglements-consolides/)
+
